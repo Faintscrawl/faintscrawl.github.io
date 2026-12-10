@@ -6,7 +6,7 @@ layout: default
 
 ### Short Version  
 
-I was born in southwestern Ontario and moved to Montreal for university when I was 19. I've been here ever since, making a living teaching English literature. My wife also works in higher education. I have two children who are in their twenties. I write (of course). I've also dabbled in "filmmaking" (to use the pretentious term). I like to ride bicycles.  
+Thomas Andrew Abray was born in southwestern Ontario and moved to Montreal for university when he was 19. He has lived here ever since, making a living teaching English literature. His wife also works in higher education. He has two children who are in their twenties. He writes (of course). He has also dabbled in "filmmaking" (to use the pretentious term). He likes to ride bicycles.  
 
 ### Medium Version
 
