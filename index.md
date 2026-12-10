@@ -2,14 +2,26 @@
 layout: default
 ---
 
-You found me.
+You found me, [Tom Abray](./bio.html).    
 
-[Bio](./bio.html).
+author of   
+[Pollen](https://mtlreviewofbooks.ca/reviews/pollen/)  
+[Where I Wanted to Be](https://mtlreviewofbooks.ca/reviews/where-i-wanted-to-be/)   
+[Short Films](https://www.goodreads.com/book/show/205397092-short-films)  
 
-# Works
-Pollen  
-Where I Wanted to Be  
-Short Films
+as well as  
+[Better to Know](https://pleaseseeme.com/issue-18-choices/better-to-know-psm-18-fiction-tom-abray/)  
+[Mineral Assortment](https://rocksaltjournal.com/issues/fall-2022/mineral-assortment/)  
+[This Is Not a Poem](http://www.paperplates.org/pp16.pdf), page 11  
+
+director of  
+[dramatic shorts](https://www.youtube.com/playlist?list=PL3NdoQ47XVLpatVZI4BtOGL9j8Xvi1wm4)  
+[short docs](https://www.youtube.com/playlist?list=PL3NdoQ47XVLpatVZI4BtOGL9j8Xvi1wm4)  
+
+
+
+
+
 
 
 
