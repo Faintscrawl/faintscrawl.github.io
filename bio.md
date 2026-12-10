@@ -2,8 +2,8 @@
 layout: default
 ---
 
-## Welcome to another page
+## Bio
 
-_yay_
+Born in London, Ontario.
 
 [back](./)
