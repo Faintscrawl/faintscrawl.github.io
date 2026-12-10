@@ -12,7 +12,7 @@ Thomas Andrew Abray was born in southwestern Ontario and moved to Montreal for u
 
 I was born in London, Ontario. My dad worked in the lithography trade. My mom had worked for the [Canadian National Railway](https://en.wikipedia.org/wiki/Canadian_National_Railway) but stopped working to raise me and my brother.
 
-For the first five years of my life, I lived in Lambeth, a village on the outskirts of London. When I was in kindergarten, we moved to farmhouse a couple of kilometres outside of Strathroy, Ontario. I attended a small elementary school. For fun, I played hockey and baseball, and did a bunch of other sports, like gymnastics and cross-country running. Influenced my dad's interests, I also raced motocross for a few years before I switched to cycling.  
+For the first five years of my life, I lived in Lambeth, a village on the outskirts of London. When I was in kindergarten, we moved to farmhouse a couple of kilometres outside of Strathroy, Ontario. I attended a small elementary school. For fun, I played hockey and baseball, and did a bunch of other sports, like gymnastics and cross-country running. Influenced by my dad's interests, I also raced motocross for a few years before I switched to cycling.  
 
 I liked to read. We owned very few books, but my mother took me to the library and my grandmother, who was a reader, occasionally gave me books. We had an old typewriter that I liked to play with. I got some praise for stories I wrote for class. 
 
@@ -57,6 +57,8 @@ In September 2000, just as I started teaching, my dad was hospitalized due to co
 On February 23, 2002, I went out for a drink with a woman I'd met online. She had a vodka and tonic. I had a pint of Cheval Blanc. After one drink each, we walked twelve blocks back to my place. It was a cold night. I brewed her a cup of chamomile tea. ("Not too strong," she said.) And then I drove her home. We moved in together a year later. As I type this, she is downstairs emptying the dishwasher.
 
 In about 2009, with two toddlers at home, I became the co-chair of the English department. Two years later, the chair.
+
+In late 2010, my mother died of cancer. A man I don't remember having ever met before came to her funeral and told me about some of the good times they had back when they worked for CN Railway.  
 
 In 2011, my collection of stories, *Pollen* was published. It was shortlisted for the Concordia First Book Prize and the Paragraphe Hugh MacLennan Prize for Fiction, as well as being longlisted for the Relit Award. 
 
