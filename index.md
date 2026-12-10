@@ -16,7 +16,7 @@ as well as
 
 director of  
 [dramatic shorts](https://www.youtube.com/playlist?list=PL3NdoQ47XVLpatVZI4BtOGL9j8Xvi1wm4)  
-[short docs](https://www.youtube.com/playlist?list=PL3NdoQ47XVLpatVZI4BtOGL9j8Xvi1wm4)  
+[short docs](https://www.youtube.com/playlist?list=PL3NdoQ47XVLoMHbC21iz_51PYwadUFB6G)    
 
 
 
