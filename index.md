@@ -7,7 +7,7 @@ You found me, [Tom Abray](./bio.html).
 author of   
 [Pollen](https://mtlreviewofbooks.ca/reviews/pollen/)  
 [Where I Wanted to Be](https://mtlreviewofbooks.ca/reviews/where-i-wanted-to-be/)   
-[Short Films](https://www.goodreads.com/book/show/205397092-short-films)  
+[Short Films](https://www.amazon.ca/Short-Films-Tom-Abray-ebook/dp/B0CM7DP81V)  
 
 as well as  
 [Better to Know](https://pleaseseeme.com/issue-18-choices/better-to-know-psm-18-fiction-tom-abray/)  
