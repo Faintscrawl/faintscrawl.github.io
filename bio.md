@@ -6,15 +6,15 @@ layout: default
 
 ### Short Version  
 
-Thomas Andrew Abray was born in southwestern Ontario and moved to Montreal for university when he was 19. He has lived here ever since, making a living teaching English literature. His wife also works in higher education. He has two children who are in their twenties. He writes (of course). He has also dabbled in "filmmaking" (to use the pretentious term). He likes to ride bicycles.  
+Thomas Andrew Abray was born in southwestern Ontario and moved to Montreal for university when he was 19. He teaches English literature and creative writing. He writes and dabbles in "filmmaking". He likes to ride bicycles.  
 
 ### Medium Version
 
 I was born in London, Ontario. My dad worked in the lithography trade. My mom had worked for the [Canadian National Railway](https://en.wikipedia.org/wiki/Canadian_National_Railway) but stopped working to raise me and my brother.
 
-For the first five years of my life, I lived in Lambeth, a village on the outskirts of London. When I was in kindergarten, we moved to farmhouse a couple of kilometres outside of Strathroy, Ontario. I attended a small elementary school. For fun, I played hockey and baseball, and did a bunch of other sports, like gymnastics and cross-country running. Influenced by my dad's interests, I also raced motocross for a few years before I switched to cycling.  
+For the first five years of my life, I lived in Lambeth, a village on the outskirts of London. When I was in kindergarten, we moved to farmhouse a couple of kilometres outside of Strathroy, Ontario. I attended a small elementary school. I played hockey and baseball, and did a bunch of other sports, like gymnastics and cross-country running. Influenced by my dad's interests, I also raced motocross for a few years before I switched to cycling.  
 
-I liked to read. We owned very few books, but my mother took me to the library and my grandmother, who was a reader, occasionally gave me books. We had an old typewriter that I liked to play with. I got some praise for stories I wrote for class. 
+I liked to read. We owned very few books, but my mother took me to the library and my grandmother, who was a reader, occasionally gave me books. We had an old typewriter that I liked to play with. 
 
 My parents bought a Vic20 and then a Commodore 64. I did a tiny bit of "programming", as we called it then. For a school project, I wrote a multiple choice quiz about the history of Strathroy. I took two computer courses in high school.
 
@@ -50,7 +50,7 @@ Around that time, I got a poem published in *Harpweaver* a journal in Ontario. M
 
 In about 1999, I started an online literary magazine called The Woolly Mammoth. That was my introduction to putting content on the world wide web. Like a lot of people, I got quite excited about the internet. I spent way too many hours curating a few literature-related categories for the [DMOZ Open Directory Project](https://en.wikipedia.org/wiki/DMOZ). Then the Google search engine launched and, as far as I can tell, all the directories became obsolete.
 
-By 2000, I finished my masters and was hired at John Abbott College (CEGEP) after a demanding interview process.
+By 2000, I finished my masters and was hired at John Abbott College (CEGEP).
 
 In September 2000, just as I started teaching, my dad was hospitalized due to complications from liver disease. He recovered but died a year later of internal bleeding. His funeral was on September 11, 2001.
 
